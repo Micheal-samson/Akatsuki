@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <title>The Akatsuki</title>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"><img src="./cloud.png" alt=""></a>
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#">About us</a>
+            <a href="#">Member</a>
+            <a href="#">Stream</a>
+        </nav>
+        <div class="invisible"></div>
+    </header>
+    
+    <section class="home">
+        <div class="text-content">
+            <h2>THE AKATSUKI</h2>
+            <span>is now assembled.</span>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore blanditiis maxime iure numquam repellendus iste totam maiores, neque praesentium et nesciunt, obcaecati libero esse. Quod fugit blanditiis delectus modi iure.</p>
+            <div class="button">
+                <button class="btn">Explore</button>
+                <button class="btn">More</button>
+            </div>
+        </div>
+        <div class="image">
+            <div class="imageSet1">
+                <img src="./Naruto-Pain-PNG-File.png" alt="">
+                <img src="./Itachi-Uchiha-PNG-Pic-Background.png" alt="">
+                <img src="./pngfind.com-kisame-png-4863750.png" alt="">
+                <img src="./pngwing.com.png" alt="">
+                <img src="./kakuzu.png" alt="">
+                <img src="./pngegg.png" alt="">
+                <img src="./konan.png" alt="">
+                <img src="./sasori.png" alt="">
+                <img src="./zetsu.png" alt="">
+                <img src="./toppng.com-avatar-image-for-princearagorn1-obito-uchiha-tobi-1024x1926.png" alt="">
+            </div>
+        </div>
+    </section>
+    
+    <section class="about">
+        <h2 class="heading">About<span>Us</span></h2>
+        <div class="content">
+            <img src="./akatus.png" alt="">
+            <div class="text">
+                <h2>THE AKATSUKI</h2>
+                <h3>Organization</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo beatae rerum aut reiciendis commodi, ullam ratione consequuntur dolor repudiandae tempore temporibus! Quam nihil pariatur rem tempore reiciendis repellat, voluptatibus nobis quo dolores dignissimos vitae ullam consequuntur. Atque cumque amet reiciendis minima, ducimus ad rerum labore doloribus, soluta dolores quae deserunt facilis veritatis fuga consectetur, harum eius. Tenetur error alias voluptatem dolore beatae voluptate architecto, ipsam nesciunt aut perferendis expedita sunt.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="Members-section">
+        <h2 class="heading">Our<span>Members</span></h2>
+        <div class="members-grid">
+            <div class="member-card" onclick="openModal(0)">
+                <img src="./Naruto-Pain-PNG-File.png" alt="Pain">
+                <div class="member-info">
+                    <h3>Pain</h3>
+                    <p>Nagato Uzumaki</p>
+                    <span class="click-hint">Click to learn more</span>
+                </div>
+            </div>
+            <div class="member-card" onclick="openModal(1)">
+                <img src="./konan.png" alt="Konan">
+                <div class="member-info">
+                    <h3>Konan</h3>
+                    <p>Konan</p>
+                    <span class="click-hint">Click to learn more</span>
+                </div>
+            </div>
+            <div class="member-card" onclick="openModal(2)">
+                <img src="./Itachi-Uchiha-PNG-Pic-Background.png" alt="Itachi">
+                <div class="member-info">
+                    <h3>Itachi</h3>
+                    <p>Itachi Uchiha</p>
+                    <span class="click-hint">Click to learn more</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="memberModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="">
+                <div class="modal-text">
+                    <h2 id="modalName"></h2>
+                    <h3 id="modalRealName"></h3>
+                    <p id="modalDescription"></p>
+                    <button class="modal-btn" onclick="closeModal()">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <section class="stream">
+        <h2 class="heading">Stream<span>Partner</span></h2>
+        <div class="image-content">
+            <div class="image-information">
+                <img src="./flx.png" alt="">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio consequatur perspiciatis suscipit minus iste ipsum enim cum fugiat? Magnam, voluptate.</p>
+            </div>
+            <div class="image-information">
+                <img src="./cruncuyroll.png" alt="">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio consequatur perspiciatis suscipit minus iste ipsum enim cum fugiat? Magnam, voluptate.</p>
+            </div>
+            <div class="image-information">
+                <img src="./hulu-icon.png" alt="">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio consequatur perspiciatis suscipit minus iste ipsum enim cum fugiat? Magnam, voluptate.</p>
+            </div>
+            <div class="image-information">
+                <img src="./funa.png" alt="">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio consequatur perspiciatis suscipit minus iste ipsum enim cum fugiat? Magnam, voluptate.</p>
+            </div>
+        </div> 
+        <footer class="footer">
+            <div class="text">
+                <p>michealsamson902@gmail.com||All Right Reserved</p>
+            </div>
+        </footer>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
